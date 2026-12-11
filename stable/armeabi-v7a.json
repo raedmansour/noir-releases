@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "packageId": "com.noir.app",
-  "versionName": "0.7.5",
-  "versionCode": 1201,
+  "versionName": "0.7.6",
+  "versionCode": 1205,
   "abi": "armeabi-v7a",
   "minSdk": 25,
-  "apkSize": 59303269,
-  "apkUrl": "https://github.com/raedmansour/noir-releases/releases/download/v0.7.5/NOIR-0.7.5-armeabi-v7a.apk",
-  "sha256": "550ae2530368ca33b8f888cde0e2c1d5e17df855b123490435d19cbeedbb9955"
+  "apkSize": 59313761,
+  "apkUrl": "https://github.com/raedmansour/noir-releases/releases/download/v0.7.6/NOIR-0.7.6-armeabi-v7a.apk",
+  "sha256": "7c3348101ed4a7a9a11ed919ff12e626f7286cc27c05a96297dd70bc3930ba67"
 }
